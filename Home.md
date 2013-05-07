@@ -25,7 +25,8 @@ And of course you can do that many many times, adding new shapes to the same sta
 
 To delete a tile shape, do use the following:
 
-`cpSpaceRemoveShape(space, tileShape);`
-`cpShapeFree(tileShape)`
+`cpSpaceRemoveShape(space, tileShape);
+
+cpShapeFree(tileShape)`
 
 Note that you **must remove the shape before freeing it** otherwise you will crash.
