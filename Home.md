@@ -4,7 +4,7 @@ Welcome to the Chipmunk-Physics wiki!
 
 ### Adding a bunch of static bodies (useful for very large tiled worlds)
 
-`
+
 cpSpace* space = cpSpaceNew();
 
 cpVect gravity = cpv(0, -9.8);
@@ -20,7 +20,6 @@ cpShapeSetFriction(tileShape, 0.7);
 
 cpSpaceAddShape(space, tileShape);
 
-`
 
 And of course you can do that many many times, adding new shapes to the same static body but at different positions.
 
