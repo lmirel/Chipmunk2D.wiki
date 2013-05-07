@@ -5,9 +5,9 @@ Welcome to the Chipmunk-Physics wiki!
 ### Adding a bunch of static bodies (useful for very large tiled worlds)
 
 
-`cpSpace* space = cpSpaceNew();
-cpVect gravity = cpv(0, -9.8);
-cpSpaceSetGravity(space, gravity);`
+    cpSpace* space = cpSpaceNew();
+    cpVect gravity = cpv(0, -9.8);
+    cpSpaceSetGravity(space, gravity);
 
 // each space has its own static body, so in the case of a large tiled world, we'll just add
 // shapes to that one body, which means that it's quite cheap. (this is equivalent to Box2D's adding
