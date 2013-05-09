@@ -1,5 +1,7 @@
 Welcome to the Chipmunk-Physics wiki!
 
+[FAQ](https://github.com/slembcke/Chipmunk-Physics/wiki/FAQ)
+
 # Basic walkthrough examples (C++, but applicable to other languages)
 
 ## Adding a bunch of static bodies (useful for very large tiled worlds)
